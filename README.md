@@ -14,16 +14,14 @@ self-contained binary that needs no asset files at run time.
 
 ## Controls
 
-Keyboard only.
+| Action | Key | Gamepad |
+|--------|-----|---------|
+| Move   | Arrow keys | D-pad or left stick |
+| Fire   | Space (the gun also fires while you move) | A / B |
+| Start  | Space / Enter | A / B |
+| Quit   | Esc | Start |
 
-| Action | Key |
-|--------|-----|
-| Move   | Arrow keys |
-| Fire   | Space (the gun also fires while you move) |
-| Start  | Space / Enter |
-| Quit   | Esc |
-
-In the browser, Esc doesn't quit; close the tab instead.
+The gamepad works in the browser too: press one of its buttons once so the browser makes it available to the page. In the browser, Esc and Start don't quit; close the tab instead.
 
 The picture below shows which key each action uses. They're all arrow keys, `Space` and `Enter`, which sit in the same place on every keyboard layout.
 

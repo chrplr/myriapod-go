@@ -71,8 +71,8 @@ var (
 	audio  *Audio
 )
 
-// spacePressed reports a fresh press of a start key — Space or Enter — (down
-// now, up last frame).
+// spacePressed reports a fresh press of a start key — Space, Enter or a gamepad
+// face button — (down now, up last frame).
 func spacePressed() bool {
 	if keyDown_space() || keyDown_enter() {
 		if spaceDown {
