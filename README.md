@@ -14,12 +14,14 @@ self-contained binary that needs no asset files at run time.
 
 ## Controls
 
-| Action | Key | Gamepad |
-|--------|-----|---------|
-| Move   | Arrow keys | D-pad or left stick |
-| Fire   | Space (the gun also fires while you move) | A / B |
-| Start  | Space / Enter | A / B |
-| Quit   | Esc | Start |
+| Action | Key | Gamepad | Phone or tablet |
+|--------|-----|---------|-----------------|
+| Move   | Arrow keys | D-pad or left stick | On-screen pad |
+| Fire   | Space (the gun also fires while you move) | A / B | On-screen Fire button |
+| Start  | Space / Enter | A / B | Fire button |
+| Quit   | Esc | Start | — |
+
+On a phone or tablet, the browser version shows its controls below the game, or on each side of it when the device is held sideways.
 
 The gamepad works in the browser too: press one of its buttons once so the browser makes it available to the page. In the browser, Esc and Start don't quit; close the tab instead.
 
